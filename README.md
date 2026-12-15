@@ -90,18 +90,26 @@
 **[실제 운영 웹 앱 바로가기](https://mongmongplay.pages.dev/)**  
 <sub>매장 내 가로형 태블릿 화면에 맞춰 개발한 서비스입니다. PC에서는 가로 화면으로 확인하는 것을 권장합니다.</sub>
 
-**문제 정의** — 수백 종의 보드게임 중 인원과 취향에 맞는 게임을 찾기 어렵고, 게임 위치와 이용 정보를 매번 직원에게 문의해야 하는 불편함을 줄이고자 했습니다.
-
-**해결 방법** — 409종의 게임 데이터를 활용해 조건별 검색·추천, 게임 상세 정보와 설명 영상, 매장 내 게임 위치, 메뉴 및 이용 안내를 하나의 태블릿 전용 웹 앱으로 구성했습니다.
-
-**기술적 판단** — 플레이 가능한 인원을 먼저 확인하고 장르·난이도·시간 등 선호 조건에 가중치를 부여하는 규칙 기반 추천을 구현했습니다. Flutter Web을 활용해 브라우저에서 접근할 수 있도록 하고, 매장 내 가로형 태블릿을 중심으로 화면과 탐색 흐름을 구성했습니다.
-
+<table>
+<tr>
+<td width="38%" valign="top">
+<a href="https://mongmongplay.pages.dev/"><img src="https://raw.githubusercontent.com/Ms-211/mongmong_app_portfolio/main/mongmong-home.png" alt="몽몽플레이 실제 운영 태블릿 웹 앱 메인 화면" width="100%"></a>
+</td>
+<td valign="top">
+<p><b>문제 정의</b><br>수백 종의 보드게임 중 인원과 취향에 맞는 게임을 찾기 어렵고, 게임 위치와 이용 정보를 매번 직원에게 문의해야 하는 불편함을 줄이고자 했습니다.</p>
+<p><b>해결 방법</b><br>409종의 게임 데이터를 활용해 조건별 검색·추천, 게임 상세 정보와 설명 영상, 매장 내 게임 위치, 메뉴 및 이용 안내를 하나의 태블릿 전용 웹 앱으로 구성했습니다.</p>
+<p><b>기술적 판단</b><br>플레이 가능한 인원을 먼저 확인하고 장르·난이도·시간 등 선호 조건에 가중치를 부여하는 규칙 기반 추천을 구현했습니다. Flutter Web을 활용해 브라우저에서 접근할 수 있도록 하고, 매장 내 가로형 태블릿을 중심으로 화면과 탐색 흐름을 구성했습니다.</p>
 <sub>Flutter Web · Dart · JSON · Cloudflare Pages</sub>
+</td>
+</tr>
+</table>
+
+<sub>실제 운영 웹 앱의 메인 화면입니다. 이미지를 클릭하면 운영 서비스로 이동합니다.</sub>
 
 [공개 데모 소스코드](https://github.com/Ms-211/mongmong_app_portfolio) · [추천 로직 문서](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/recommendation.md)
 
 
-> 프로젝트 이미지는 가상 데이터 기반의 공개 예시입니다. 공개 저장소는 운영 데이터와 분리되어 있으며, Linen Studio의 공개 데모에는 실제 외부 API 및 문의 전송 연동이 포함되어 있지 않습니다.
+> JoPingPong, Sunday Pingpong League, Linen Studio의 이미지는 가상 데이터 기반의 공개 예시이며, Mongmong Play의 이미지는 실제 운영 화면입니다. 공개 저장소는 운영 데이터와 분리되어 있으며, Linen Studio의 공개 데모에는 실제 외부 API 및 문의 전송 연동이 포함되어 있지 않습니다.
 
 ## 실무 경험
 
