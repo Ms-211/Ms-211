@@ -81,17 +81,25 @@
 
 [실제 운영 사이트](https://hanafnc.com/) · [공개 데모 소스코드 (Linen Studio)](https://github.com/Ms-211/linen-studio-portfolio) · [기술 문서](https://github.com/Ms-211/linen-studio-portfolio/blob/main/docs/PROJECT.md)
 
-### 04. [Mongmong Play](https://github.com/Ms-211/mongmong_app_portfolio) — 보드게임 검색 및 추천 서비스
+### 04. [Mongmong Play](https://github.com/Ms-211/mongmong_app_portfolio) — 매장 태블릿 전용 웹 앱
 
-**문제 정의** — 매장을 방문한 고객이 수백 종의 게임 중 인원과 취향에 맞는 게임을 직접 찾기 어렵습니다.
+**실제 매장 운영 서비스 · Flutter Web · 가로형 태블릿 전용**
 
-**해결 방법** — 409종의 게임 데이터를 활용해 조건별 검색, 추천, 게임 상세 정보 및 매장 이용 안내를 제공하는 서비스를 개발했습니다.
+보드게임 카페 몽몽플레이를 방문한 고객이 매장 태블릿에서 직접 게임을 찾고 추천받으며, 메뉴와 이용 정보를 확인할 수 있도록 개발한 웹 애플리케이션입니다.
 
-**기술적 판단** — 플레이 가능한 인원을 먼저 확인하고, 장르·난이도·시간 등 선호 조건에 가중치를 부여하는 규칙 기반 추천을 구현했습니다. 모든 조건을 정확히 만족하지 않아도 점수를 기준으로 후보를 제시합니다.
+**[실제 운영 웹 앱 바로가기](https://mongmongplay.pages.dev/)**  
+<sub>매장 내 가로형 태블릿 화면에 맞춰 개발한 서비스입니다. PC에서는 가로 화면으로 확인하는 것을 권장합니다.</sub>
 
-<sub>Flutter · Dart · JSON</sub>
+**문제 정의** — 수백 종의 보드게임 중 인원과 취향에 맞는 게임을 찾기 어렵고, 게임 위치와 이용 정보를 매번 직원에게 문의해야 하는 불편함을 줄이고자 했습니다.
 
-[소스코드](https://github.com/Ms-211/mongmong_app_portfolio) · [추천 로직 문서](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/recommendation.md) · [운영 서비스](https://mongmongplay.pages.dev/)
+**해결 방법** — 409종의 게임 데이터를 활용해 조건별 검색·추천, 게임 상세 정보와 설명 영상, 매장 내 게임 위치, 메뉴 및 이용 안내를 하나의 태블릿 전용 웹 앱으로 구성했습니다.
+
+**기술적 판단** — 플레이 가능한 인원을 먼저 확인하고 장르·난이도·시간 등 선호 조건에 가중치를 부여하는 규칙 기반 추천을 구현했습니다. Flutter Web을 활용해 브라우저에서 접근할 수 있도록 하고, 매장 내 가로형 태블릿을 중심으로 화면과 탐색 흐름을 구성했습니다.
+
+<sub>Flutter Web · Dart · JSON · Cloudflare Pages</sub>
+
+[공개 데모 소스코드](https://github.com/Ms-211/mongmong_app_portfolio) · [추천 로직 문서](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/recommendation.md)
+
 
 > 프로젝트 이미지는 가상 데이터 기반의 공개 예시입니다. 공개 저장소는 운영 데이터와 분리되어 있으며, Linen Studio의 공개 데모에는 실제 외부 API 및 문의 전송 연동이 포함되어 있지 않습니다.
 
