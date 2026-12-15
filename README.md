@@ -19,7 +19,7 @@
 | :--- | :--- | :--- |
 | 고객의 요청과 실제 업무 흐름을 이해합니다. | 누락된 요구사항, 반복 업무, 예외 상황을 찾아 보완합니다. | Java와 DB 실무 경험을 바탕으로 설계하고, Codex를 활용해 구현·검증합니다. |
 
-기업 웹 서비스 개발·유지보수와 사업체 운영을 경험했습니다. 개발자의 관점뿐 아니라 실제 사용자의 관점에서도 업무를 바라보며, 요청받은 기능의 구현을 넘어 고객이 필요로 하는 해결책을 만드는 데 집중합니다.
+기업 웹 서비스 개발·유지보수, 유상 프리랜서 프로젝트 수행과 사업체 운영을 경험했습니다. 개발자의 관점뿐 아니라 실제 사용자의 관점에서도 업무를 바라보며, 요청받은 기능의 구현을 넘어 고객이 필요로 하는 해결책을 만드는 데 집중합니다.
 
 ## 대표 프로젝트
 
@@ -59,7 +59,11 @@
 
 [소스코드](https://github.com/Ms-211/sunday-pingpong-league) · [순위 계산 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/standings/calculateStandings.ts)
 
-### 03. [Linen Studio](https://github.com/Ms-211/linen-studio-portfolio) — 기업 웹사이트 및 통계 대시보드
+### 03. 하나에프앤씨 — 기업 웹사이트 및 통계 대시보드
+
+**프리랜서 개발 프로젝트 · 실제 기업 의뢰**
+
+기업의 의뢰를 받아 유상으로 수행한 프로젝트입니다. 공개 저장소인 Linen Studio는 실제 개발 결과물을 바탕으로 기업 내부 자료와 운영 연동을 제외하고 재구성한 포트폴리오 데모입니다.
 
 <table>
 <tr>
@@ -75,7 +79,7 @@
 </tr>
 </table>
 
-[공개 데모 소스코드](https://github.com/Ms-211/linen-studio-portfolio) · [기술 문서](https://github.com/Ms-211/linen-studio-portfolio/blob/main/docs/PROJECT.md)
+[실제 운영 사이트](https://hanafnc.com/) · [공개 데모 소스코드 (Linen Studio)](https://github.com/Ms-211/linen-studio-portfolio) · [기술 문서](https://github.com/Ms-211/linen-studio-portfolio/blob/main/docs/PROJECT.md)
 
 ### 04. [Mongmong Play](https://github.com/Ms-211/mongmong_app_portfolio) — 보드게임 검색 및 추천 서비스
 
@@ -100,7 +104,14 @@
 - 마케팅 비용 부과 대상 식별 로직 및 DB 테이블 설계, **고객 데이터 약 28,000건 정합성 개선**
 - Docker·Zabbix 기반 사내 모니터링 시스템 구축 및 Mattermost 자동 알림 연동
 
-이후 사업체를 직접 운영하며 현업의 요구사항을 파악하고 실제 운영에 필요한 서비스를 기획·개발해 왔습니다.
+**프리랜서 | 하나에프앤씨 기업 웹사이트 및 통계 대시보드 개발**
+
+- 기업 고객의 요구사항을 반영한 반응형 웹사이트 및 문의 기능 개발
+- 문의 입력 검증, 첨부파일 처리 및 이메일 전송 기능 구현
+- GA4·Google Search Console API 연동 및 방문·검색·문의 통계 대시보드 개발
+- Cloudflare 기반 서비스 배포 구성
+
+사업체 운영 경험을 통해서도 현업의 요구사항을 파악하고 실제 운영에 필요한 서비스를 기획·개발해 왔습니다.
 
 ## 개발 방식
 
