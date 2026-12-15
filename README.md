@@ -1,91 +1,124 @@
 <div align="center">
 
-# 김민성 · KIM MIN SUNG
+<sub>SOFTWARE DEVELOPER</sub>
+
+# KIM MIN SUNG · 김민성
 
 ### 고객이 편하다고 느끼는 기술을 만드는 개발자
 
-요구사항을 그대로 구현하는 데 그치지 않고,<br>
-고객이 미처 발견하지 못한 불편함까지 찾아 더 나은 사용 경험을 설계합니다.
-
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
-![Database](https://img.shields.io/badge/Database-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-AI%20Assisted%20Development-181717?style=flat-square)
-![Business Automation](https://img.shields.io/badge/Business-Automation-0D9488?style=flat-square)
+고객의 요청에서 출발하여, 미처 발견하지 못한 불편함을 찾고<br>
+더 나은 업무 흐름과 사용 경험을 설계합니다.
 
 </div>
 
 ---
 
-## 저를 소개합니다
+## 핵심 역량
 
-Java와 데이터베이스를 기반으로 웹 서비스를 개발하고 운영해 왔습니다. 기업의 그룹웨어와 교육 서비스 유지보수부터 실제 사업체 운영, 업무 자동화 시스템 개발까지 경험하며 **개발자와 사용자의 관점에서 함께 문제를 바라보는 것**을 중요하게 생각하게 되었습니다.
+| 요구사항 분석 · Analyze | 문제 발굴 · Discover | 설계 및 구현 · Develop |
+| :--- | :--- | :--- |
+| 고객의 요청과 실제 업무 흐름을 이해합니다. | 누락된 요구사항, 반복 업무, 예외 상황을 찾아 보완합니다. | Java와 DB 실무 경험을 바탕으로 설계하고, Codex를 활용해 구현·검증합니다. |
 
-저의 강점은 고객의 요청을 분석하면서 명시된 요구사항뿐 아니라 누락된 기능, 불편한 업무 흐름, 발생 가능한 예외 상황을 추가로 발굴하는 것입니다.
-
-최근에는 Codex를 활용해 기획부터 설계, 구현, 테스트까지 개발 전반의 생산성을 높이고 있습니다. 기술 자체보다 고객이 실제로 편리함을 느끼는 결과를 만드는 것이 목표입니다.
-
-## 제가 일하는 방식
-
-<div align="center">
-
-**01. 고객 요청 분석 → 02. 기획 → 03. 요구사항 보완**<br>
-↓<br>
-**04. 시스템·DB 설계 → 05. 코드 작성 → 06. 테스트**
-
-</div>
-
-| 단계 | 중점적으로 생각하는 부분 |
-| :--- | :--- |
-| 고객 요청 분석 및 기획 | 고객이 해결하고자 하는 문제와 실제 업무 흐름 파악 |
-| 요구사항 보완 | 누락된 기능, 잠재적인 불편함, 예외 상황 발굴 |
-| 설계 | 데이터 정합성, 권한, 업무 규칙, 유지보수 고려 |
-| 구현 | Codex를 활용한 개발과 생성 코드 검토 |
-| 테스트 | 고객 요구사항 충족 여부와 정상·예외 시나리오 검증 |
+기업 웹 서비스 개발·유지보수와 사업체 운영을 경험했습니다. 개발자의 관점뿐 아니라 실제 사용자의 관점에서도 업무를 바라보며, 요청받은 기능의 구현을 넘어 고객이 필요로 하는 해결책을 만드는 데 집중합니다.
 
 ## 대표 프로젝트
 
+### 01. [JoPingPong](https://github.com/Ms-211/JoPingPong-portfolio) — 레슨 관리 업무 자동화
+
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Ms-211/JoPingPong-portfolio"><img src="https://raw.githubusercontent.com/Ms-211/JoPingPong-portfolio/main/docs/screenshots/dashboard.png" alt="JoPingPong 가상 데이터 대시보드" width="100%"></a>
-<h3><a href="https://github.com/Ms-211/JoPingPong-portfolio">JoPingPong</a></h3>
-<b>탁구장 레슨 출석 및 횟수 관리 시스템</b>
-<p>QR 출석 요청부터 승인, 레슨권 차감, 취소 복구까지 하나의 업무 흐름으로 연결했습니다.</p>
-<ul><li>반복 업무 자동화 및 중복 차감 방지</li><li>DB 권한 제어, 감사 이력 및 데이터 정합성</li></ul>
-<sub>Next.js · TypeScript · PostgreSQL · Supabase</sub>
+<td width="38%" valign="top">
+<a href="https://github.com/Ms-211/JoPingPong-portfolio"><img src="https://raw.githubusercontent.com/Ms-211/JoPingPong-portfolio/main/docs/screenshots/dashboard.png" alt="가상 회원 데이터로 구성한 레슨 관리 대시보드" width="100%"></a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Ms-211/sunday-pingpong-league"><img src="https://raw.githubusercontent.com/Ms-211/sunday-pingpong-league/main/docs/images/league-board.png" alt="일요 탁구 리그 가상 데이터 대진표" width="100%"></a>
-<h3><a href="https://github.com/Ms-211/sunday-pingpong-league">Sunday Pingpong League</a></h3>
-<b>탁구 리그 운영 및 통계 관리 시스템</b>
-<p>참가자 관리, 대진 생성, 결과 입력, 순위 산정과 시즌 통계를 하나의 서비스로 구성했습니다.</p>
-<ul><li>대진표 및 순위 계산 자동화</li><li>경기 기록과 시즌 통계 관리</li></ul>
-<sub>Next.js · TypeScript · Supabase</sub>
+<td valign="top">
+<p><b>문제 정의</b><br>출석과 레슨권 잔여 횟수를 별도로 관리하면 기록 누락, 중복 차감, 잘못된 승인 취소가 발생할 수 있습니다.</p>
+<p><b>해결 방법</b><br>QR 출석 요청 → 코치 승인 → 레슨권 자동 차감 → 취소 시 복구를 하나의 업무 흐름으로 연결했습니다.</p>
+<p><b>기술적 판단</b><br>PostgreSQL RPC와 잠금·상태 재검사를 통해 중복 처리를 방어하고, 원래 차감한 레슨권을 식별해 복구합니다. 승인 당시의 잔여 횟수와 감사 이력도 보존하도록 설계했습니다.</p>
+<sub>Next.js · TypeScript · PostgreSQL · Supabase · Cloudflare</sub>
 </td>
 </tr>
 </table>
 
-<sub>위 화면은 개인정보를 제외한 가상 데이터 기반의 프로젝트 예시입니다.</sub>
+[소스코드](https://github.com/Ms-211/JoPingPong-portfolio) · [DB 설계](https://github.com/Ms-211/JoPingPong-portfolio/blob/main/docs/database.md) · [트러블슈팅](https://github.com/Ms-211/JoPingPong-portfolio/blob/main/docs/troubleshooting.md)
 
-| 프로젝트 | 해결하고자 한 문제 및 구현 내용 |
-| :--- | :--- |
-| [**Linen Studio**](https://github.com/Ms-211/linen-studio-portfolio) | 기업 홈페이지에서 고객이 서비스를 쉽게 이해하고 문의할 수 있도록 구성. 방문·검색·문의 통계 대시보드 구현. **HTML · CSS · JavaScript · Cloudflare** |
-| [**Mongmong Play**](https://github.com/Ms-211/mongmong_app_portfolio) | 매장 고객이 자신에게 맞는 게임을 쉽게 찾을 수 있도록 409종의 게임 데이터를 활용한 검색 및 가중치 기반 추천 서비스 개발. **Flutter · Dart** |
+### 02. [Sunday Pingpong League](https://github.com/Ms-211/sunday-pingpong-league) — 리그 운영 및 통계 자동화
+
+<table>
+<tr>
+<td width="38%" valign="top">
+<a href="https://github.com/Ms-211/sunday-pingpong-league"><img src="https://raw.githubusercontent.com/Ms-211/sunday-pingpong-league/main/docs/images/league-board.png" alt="가상 선수와 경기 데이터로 구성한 리그 대진표" width="100%"></a>
+</td>
+<td valign="top">
+<p><b>문제 정의</b><br>대진표 작성, 경기 기록, 동률자 순위 계산과 시즌 통계 집계를 수작업으로 처리하면 운영 부담이 커집니다.</p>
+<p><b>해결 방법</b><br>참가자 등록부터 대진 생성, 현장 결과 입력, 순위 산정, 시즌 통계까지 하나의 웹 서비스로 구성했습니다.</p>
+<p><b>기술적 판단</b><br>동률자 간 상대 전적과 세트 득실을 반영한 순위 계산 로직을 구현했습니다. 참가 당시의 이름·부수를 스냅샷으로 저장해 선수 정보 수정 후에도 과거 기록을 유지합니다.</p>
+<sub>Next.js · TypeScript · PostgreSQL · Supabase</sub>
+</td>
+</tr>
+</table>
+
+[소스코드](https://github.com/Ms-211/sunday-pingpong-league) · [순위 계산 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/standings/calculateStandings.ts)
+
+### 03. [Linen Studio](https://github.com/Ms-211/linen-studio-portfolio) — 기업 웹사이트 및 통계 대시보드
+
+<table>
+<tr>
+<td width="38%" valign="top">
+<a href="https://github.com/Ms-211/linen-studio-portfolio"><img src="https://raw.githubusercontent.com/Ms-211/linen-studio-portfolio/main/previews/dashboard.png" alt="가상 통계 데이터 대시보드" width="100%"></a>
+</td>
+<td valign="top">
+<p><b>문제 정의</b><br>고객이 서비스 정보를 쉽게 파악하고 문의할 수 있어야 하며, 운영자는 방문·검색·문의 지표를 확인할 수 있어야 합니다.</p>
+<p><b>해결 방법</b><br>반응형 홈페이지와 문의폼, 방문 추이·검색 성과·문의 전환율을 확인하는 통계 대시보드를 개발했습니다.</p>
+<p><b>기술적 판단</b><br>입력 검증과 오류 안내를 구성하고, 통계 조회 기간을 빠르게 변경해도 이전 응답이 최신 화면을 덮어쓰지 않도록 처리했습니다. 원본 프로젝트에서는 GA4·Search Console API 및 문의 이메일을 연동했습니다.</p>
+<sub>HTML · CSS · JavaScript · Cloudflare</sub>
+</td>
+</tr>
+</table>
+
+[공개 데모 소스코드](https://github.com/Ms-211/linen-studio-portfolio) · [기술 문서](https://github.com/Ms-211/linen-studio-portfolio/blob/main/docs/PROJECT.md)
+
+### 04. [Mongmong Play](https://github.com/Ms-211/mongmong_app_portfolio) — 보드게임 검색 및 추천 서비스
+
+**문제 정의** — 매장을 방문한 고객이 수백 종의 게임 중 인원과 취향에 맞는 게임을 직접 찾기 어렵습니다.
+
+**해결 방법** — 409종의 게임 데이터를 활용해 조건별 검색, 추천, 게임 상세 정보 및 매장 이용 안내를 제공하는 서비스를 개발했습니다.
+
+**기술적 판단** — 플레이 가능한 인원을 먼저 확인하고, 장르·난이도·시간 등 선호 조건에 가중치를 부여하는 규칙 기반 추천을 구현했습니다. 모든 조건을 정확히 만족하지 않아도 점수를 기준으로 후보를 제시합니다.
+
+<sub>Flutter · Dart · JSON</sub>
+
+[소스코드](https://github.com/Ms-211/mongmong_app_portfolio) · [추천 로직 문서](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/recommendation.md) · [운영 서비스](https://mongmongplay.pages.dev/)
+
+> 프로젝트 이미지는 가상 데이터 기반의 공개 예시입니다. 공개 저장소는 운영 데이터와 분리되어 있으며, Linen Studio의 공개 데모에는 실제 외부 API 및 문의 전송 연동이 포함되어 있지 않습니다.
 
 ## 실무 경험
 
-**QCN · 웹 개발 및 운영 (2022.08 ~ 2023.11)**
+**QCN | 웹 개발 및 운영 | 2022.08 – 2023.11**
 
-- 사내 그룹웨어 개발, 고객사 VOC 처리 및 신규 화면·리포트 제작
-- 윤선생 베이직·웰스터디 웹 서비스 유지보수 및 신규 기능 개발
-- 결제 프로세스 개선, DB 테이블 설계 및 고객 데이터 약 **28,000건 정합성 개선**
-- Docker와 Zabbix를 활용한 사내 모니터링 시스템 구축 및 Mattermost 자동 알림 연동
+- 사내 그룹웨어 개발·유지보수, 신규 화면 및 Crownix Report 리포트 제작
+- 윤선생 베이직·웰스터디 웹 서비스 개발, 고객사 VOC 처리
+- 마케팅 비용 부과 대상 식별 로직 및 DB 테이블 설계, **고객 데이터 약 28,000건 정합성 개선**
+- Docker·Zabbix 기반 사내 모니터링 시스템 구축 및 Mattermost 자동 알림 연동
 
-이후 사업체를 직접 운영하면서 사용자의 입장에서 업무 프로세스를 바라보고, 실제 운영에 필요한 서비스를 기획하고 개발해 왔습니다.
+이후 사업체를 직접 운영하며 현업의 요구사항을 파악하고 실제 운영에 필요한 서비스를 기획·개발해 왔습니다.
+
+## 개발 방식
+
+<div align="center">
+
+**01 고객 요청 분석 → 02 기획 → 03 요구사항 보완**<br>
+↓<br>
+**04 시스템·DB 설계 → 05 코드 작성 → 06 테스트**
+
+</div>
+
+특히 **요구사항 보완 단계**를 중요하게 생각합니다. 고객의 요청을 정리한 뒤 누락된 기능과 예외 상황을 검토하고, 설계 단계에서 업무 규칙과 데이터 정합성을 고려합니다.
+
+Codex는 요구사항 정리, 설계 검토, 코드 작성 및 수정, 테스트에 활용합니다. 생성된 코드가 의도한 업무 규칙을 충족하는지 확인하고, 정상 흐름뿐 아니라 중복 처리·권한·오류 상황도 검증하는 것을 중요하게 생각합니다.
 
 ## 기술 스택
 
-**주력 역량 · Java / 데이터베이스 / Codex 활용 개발**
+**주력 분야 — Java · 데이터베이스 · AI 활용 개발**
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
@@ -94,28 +127,27 @@ Java와 데이터베이스를 기반으로 웹 서비스를 개발하고 운영�
 ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-181717?style=flat-square)
 
-| 구분 | 사용 경험 |
+| 분야 | 사용 경험 |
 | :--- | :--- |
 | 웹 개발 | Spring, MyBatis, JSP, JavaScript, TypeScript, Next.js, React, HTML, CSS |
 | 데이터베이스 | Oracle, PostgreSQL, MySQL, MariaDB |
 | 앱 개발 | Flutter, Dart |
-| 인프라 및 배포 | Linux, Docker, Zabbix, Cloudflare, Supabase |
+| 인프라·배포 | Linux, Docker, Zabbix, Cloudflare, Supabase |
 | 개발 도구 | Git, GitHub, Codex, ChatGPT |
 
 ## 자격증
 
+**SQLD (SQL 개발자)** · 2021.12.17<br>
+**ADsP (데이터분석 준전문가)** · 2024.09.06<br>
+<sub>한국데이터산업진흥원</sub>
+
+<details>
+<summary>기타 보유 자격증 (3개)</summary>
+
 | 자격증 | 발급기관 | 취득일 |
 | :--- | :--- | :--- |
-| SQLD (SQL 개발자) | 한국데이터산업진흥원 | 2021.12.17 |
-| ADsP (데이터분석 준전문가) | 한국데이터산업진흥원 | 2024.09.06 |
 | 네트워크 관리사 2급 | 한국정보통신자격협회 | 2020.05.19 |
 | 컴퓨터 활용능력 2급 | 대한상공회의소 | 2020.02.21 |
 | 워드프로세서 | 대한상공회의소 | 2019.02.15 |
 
----
-
-<div align="center">
-
-**기술을 사용하는 사람이 편리함을 느낄 때, 좋은 개발이 완성된다고 생각합니다.**
-
-</div>
+</details>
