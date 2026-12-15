@@ -1,6 +1,6 @@
 <div align="center">
 
-# 김민성 · Minseong Kim
+# 김민성 · KIM MIN SUNG
 
 ### 고객이 편하다고 느끼는 기술을 만드는 개발자
 
