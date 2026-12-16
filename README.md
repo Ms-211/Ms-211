@@ -186,7 +186,7 @@ AI가 생성한 결과물을 그대로 사용하는 것이 아니라, 의도한 
 <table>
 <tr>
 <td width="38%" valign="top">
-<a href="https://github.com/Ms-211/linen-studio-portfolio"><img src="https://raw.githubusercontent.com/Ms-211/linen-studio-portfolio/main/previews/dashboard.png" alt="가상 통계 데이터 대시보드" width="100%"></a>
+<a href="https://hanafnc.com/"><img src="https://raw.githubusercontent.com/Ms-211/linen-studio-portfolio/main/previews/hero-home.png" alt="하나에프앤씨 실제 기업 홈페이지 메인 화면" width="100%"></a>
 </td>
 <td valign="top">
 <p><b>프로젝트 소개</b><br>
@@ -228,7 +228,7 @@ AI가 생성한 결과물을 그대로 사용하는 것이 아니라, 의도한 
 
 [실제 운영 사이트](https://hanafnc.com/) · [공개 데모 (Linen Studio)](https://github.com/Ms-211/linen-studio-portfolio) · [기술 문서](https://github.com/Ms-211/linen-studio-portfolio/blob/main/docs/PROJECT.md) · [모바일 화면](https://github.com/Ms-211/linen-studio-portfolio/blob/main/previews/mobile.png)
 
-<sub>Linen Studio는 기업 내부 자료와 운영 연동을 제외하고 가상 브랜드·샘플 데이터로 재구성한 공개 데모입니다.</sub>
+<sub>대표 이미지는 실제 운영 홈페이지 화면입니다. Linen Studio는 기업 내부 자료와 운영 연동을 제외하고 가상 브랜드·샘플 데이터로 재구성한 공개 데모입니다.</sub>
 
 ---
 
@@ -283,7 +283,7 @@ AI가 생성한 결과물을 그대로 사용하는 것이 아니라, 의도한 
 
 ---
 
-> 프로젝트 설명은 운영 저장소의 구현을 기준으로 작성했습니다. JoPingPong·조&애플 일요리그·Linen Studio의 화면은 가상 데이터 기반 예시이며 공개 저장소는 실제 운영 자료와 분리되어 있습니다.
+> 프로젝트 설명은 운영 저장소의 구현을 기준으로 작성했습니다. JoPingPong·조&애플 일요리그의 대표 화면은 가상 데이터 기반 예시이며, 몽몽플레이·하나에프앤씨의 대표 화면은 실제 운영 화면입니다. 공개 데모의 코드와 데이터는 운영본과 분리되어 있습니다.
 
 <br>
 
