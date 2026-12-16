@@ -177,7 +177,7 @@ AI가 생성한 결과물을 그대로 사용하는 것이 아니라, 의도한 
 
 [실제 운영 웹 앱](https://mongmongplay.pages.dev/) · [공개 저장소](https://github.com/Ms-211/mongmong_app_portfolio) · [추천 로직](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/recommendation.md) · [데이터 구조](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/data.md)
 
-<sub>이미지는 실제 운영 화면입니다. 공개 데모는 이전 버전(게임 409종)이며 운영 데이터 일부, 최신 반응형 테스트 및 자동 배포 설정은 제외되어 있습니다.</sub>
+<sub>이미지는 실제 운영 화면입니다.</sub>
 
 ---
 
@@ -279,7 +279,6 @@ AI가 생성한 결과물을 그대로 사용하는 것이 아니라, 의도한 
 
 [공개 저장소](https://github.com/Ms-211/sunday-pingpong-league) · [대진 생성 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/round-robin/generateRoundRobin.ts) · [순위 계산 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/standings/calculateStandings.ts)
 
-<sub>동시 입력 충돌 방지는 최신 운영본의 구현 내용이며 현재 공개본에는 해당 후속 마이그레이션이 포함되어 있지 않습니다.</sub>
 
 ---
 
