@@ -2,7 +2,7 @@
 
 <sub>SOFTWARE DEVELOPER</sub>
 
-# KIM MIN SUNG · 김민성
+# 김민성 · KIM MIN SUNG 
 
 ### 고객의 요구를 이해하고, 더 나은 가치를 만드는 개발자
 
