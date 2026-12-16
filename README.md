@@ -69,48 +69,49 @@
 
 ---
 
-### 02. 조&애플 일요리그 — 탁구 리그 운영 및 통계 관리
+### 02. 몽몽플레이 — 매장 고객을 위한 태블릿 웹 앱
 
 <table>
 <tr>
 <td width="38%" valign="top">
-<a href="https://github.com/Ms-211/sunday-pingpong-league"><img src="https://raw.githubusercontent.com/Ms-211/sunday-pingpong-league/main/docs/images/league-board.png" alt="가상 선수와 경기 데이터로 구성한 리그 대진표" width="100%"></a>
+<a href="https://mongmongplay.pages.dev/"><img src="https://raw.githubusercontent.com/Ms-211/mongmong_app_portfolio/main/mongmong-home.png" alt="몽몽플레이 실제 운영 태블릿 웹 앱 메인 화면" width="100%"></a>
 </td>
 <td valign="top">
 <b>프로젝트 소개</b>
-<p>매주 열리는 탁구 리그의 참가자 관리, 조 편성, 대진 생성, 경기 결과 입력 및 시즌 통계를 한곳에서 관리하는 웹 서비스입니다.</p>
+<p>보드게임 카페를 직접 운영하며 고객의 게임 선택과 매장 이용 과정에서 발생하는 불편함을 개선하기 위해 개발한 Flutter 웹 앱입니다. 운영 저장소 기준 게임 433종과 메뉴 45종의 데이터를 활용합니다.</p>
 <b>담당 역할 및 운영</b>
-<p>개인 프로젝트로 공개 조회·관리자 화면, 대진·순위 계산 로직, 리그 기록 데이터 모델을 개발했으며 실제 일요리그 운영에 사용 중입니다.</p>
+<p>서비스 기획, Flutter UI, 검색·추천 로직, 게임·메뉴 데이터 연동 및 웹 배포를 담당했으며 실제 몽몽플레이 매장에서 운영 중입니다. 가로형 매장 태블릿을 주 사용 환경으로 설계했습니다.</p>
 </td>
 </tr>
 </table>
 
 **요구사항 분석 및 개선**
 
-| 운영 요구사항 | 반영한 개선 |
+| 고객 및 운영 요구사항 | 반영한 개선 |
 | :--- | :--- |
-| 매주 달라지는 참가자와 조 편성 | 선수 명부 재사용 및 회차별 대진 자동 생성 |
-| 현장에서 경기 진행 상황 확인 | 모바일 대진표, 경기 검색·필터, 점수 입력 |
-| 회차별 기록과 시즌 통계 관리 | 순위·승률·상대전적 집계 및 시즌 수상자 확정 |
-| 참가자의 편리한 기록 조회 | 별도 회원가입 없이 대진표와 개인 기록 조회 |
+| 게임 이름을 모르는 고객의 게임 선택 | 인원·난이도·장르·시간별 검색과 맞춤형 추천 |
+| 게임 위치와 규칙에 대한 반복 문의 | 보관 위치와 YouTube 설명 영상 제공 |
+| 매장 이용 정보 확인 | 메뉴·이용 요금·이용 방법·이벤트 안내 통합 |
+| 매장 태블릿 중심의 편리한 접근 | 가로형 태블릿 중심 UI 및 화면 크기·방향에 대응하는 레이아웃 |
 
 **주요 구현**
 
-- 조별 풀리그·토너먼트 대진 자동 생성 및 예선 결과에 따른 본선 편성
-- 경기 결과 입력·정정, 몰수 처리, 실시간 진행률과 순위 갱신
-- 선수별 경기 이력, 승률, 상대전적, 출석 현황 및 시즌 수상자 관리
+- 게임 데이터 기반 복합 검색, 최근 등록 게임 및 조건별 추천
+- 게임 상세 정보, 매장 내 보관 위치 및 설명 영상 제공
+- 메뉴 및 매장 이용 정보 통합, 태블릿 중심의 반응형 UI
+- GitHub Actions 기반 Flutter Web 빌드 및 Cloudflare Pages 배포 자동화
 
 **핵심 기술과 문제 해결**
 
-- **대진 자동 생성** — Circle Method로 조 내 모든 선수 조합을 한 번씩 배정하며, 홀수 인원의 경우 라운드별 휴식을 고려합니다.
-- **동률 순위 계산** — 상대전적과 동률자 간 미니리그 성적, 세트 득실을 비교하고 끝까지 동일하면 공동순위를 부여합니다.
-- **동시 입력 충돌 방지** — 운영본 PostgreSQL RPC에서 입력 화면을 열었을 당시의 경기 결과와 수정 시각을 비교해, 다른 기기가 먼저 저장한 결과를 오래된 화면에서 덮어쓰지 않도록 처리합니다.
+- **가중치 기반 추천** — 플레이 가능 인원 범위가 겹치는 게임을 선별하고 추천 인원·장르·난이도·시간·매장 추천 여부에 점수를 부여합니다. 난이도와 시간이 인접한 후보에도 부분 점수를 적용합니다.
+- **사용자 경험 개선** — 화면 크기와 방향에 맞게 레이아웃을 조정하고, 운영본 위젯 테스트에 화면 회전 시 검색 필터와 추천 조건 유지 시나리오를 포함했습니다.
+- **운영 및 배포 효율화** — 앱에 포함된 JSON으로 별도 백엔드 요청 없이 검색·추천을 수행합니다. 운영 저장소의 main 브랜치 변경 시 GitHub Actions로 웹 빌드·배포를 자동화합니다.
 
-**기술 스택** · Next.js 15, React 19, TypeScript, Supabase(PostgreSQL, Auth, Realtime), Cloudflare Workers, vinext, Vitest
+**기술 스택** · Flutter Web, Dart, Material, JSON, youtube_player_iframe, GitHub Actions, Cloudflare Pages
 
-[공개 저장소](https://github.com/Ms-211/sunday-pingpong-league) · [대진 생성 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/round-robin/generateRoundRobin.ts) · [순위 계산 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/standings/calculateStandings.ts)
+[실제 운영 웹 앱](https://mongmongplay.pages.dev/) · [공개 저장소](https://github.com/Ms-211/mongmong_app_portfolio) · [추천 로직](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/recommendation.md) · [데이터 구조](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/data.md)
 
-<sub>동시 입력 충돌 방지는 최신 운영본의 구현 내용이며 현재 공개본에는 해당 후속 마이그레이션이 포함되어 있지 않습니다.</sub>
+<sub>이미지는 실제 운영 화면입니다. 공개 데모는 이전 버전(게임 409종)이며 운영 데이터 일부, 최신 반응형 테스트 및 자동 배포 설정은 제외되어 있습니다.</sub>
 
 ---
 
@@ -159,49 +160,48 @@
 
 ---
 
-### 04. 몽몽플레이 — 매장 고객을 위한 태블릿 웹 앱
+### 04. 조&애플 일요리그 — 탁구 리그 운영 및 통계 관리
 
 <table>
 <tr>
 <td width="38%" valign="top">
-<a href="https://mongmongplay.pages.dev/"><img src="https://raw.githubusercontent.com/Ms-211/mongmong_app_portfolio/main/mongmong-home.png" alt="몽몽플레이 실제 운영 태블릿 웹 앱 메인 화면" width="100%"></a>
+<a href="https://github.com/Ms-211/sunday-pingpong-league"><img src="https://raw.githubusercontent.com/Ms-211/sunday-pingpong-league/main/docs/images/league-board.png" alt="가상 선수와 경기 데이터로 구성한 리그 대진표" width="100%"></a>
 </td>
 <td valign="top">
 <b>프로젝트 소개</b>
-<p>보드게임 카페를 직접 운영하며 고객의 게임 선택과 매장 이용 과정에서 발생하는 불편함을 개선하기 위해 개발한 Flutter 웹 앱입니다. 운영 저장소 기준 게임 433종과 메뉴 45종의 데이터를 활용합니다.</p>
+<p>매주 열리는 탁구 리그의 참가자 관리, 조 편성, 대진 생성, 경기 결과 입력 및 시즌 통계를 한곳에서 관리하는 웹 서비스입니다.</p>
 <b>담당 역할 및 운영</b>
-<p>서비스 기획, Flutter UI, 검색·추천 로직, 게임·메뉴 데이터 연동 및 웹 배포를 담당했으며 실제 몽몽플레이 매장에서 운영 중입니다. 가로형 매장 태블릿을 주 사용 환경으로 설계했습니다.</p>
+<p>개인 프로젝트로 공개 조회·관리자 화면, 대진·순위 계산 로직, 리그 기록 데이터 모델을 개발했으며 실제 일요리그 운영에 사용 중입니다.</p>
 </td>
 </tr>
 </table>
 
 **요구사항 분석 및 개선**
 
-| 고객 및 운영 요구사항 | 반영한 개선 |
+| 운영 요구사항 | 반영한 개선 |
 | :--- | :--- |
-| 게임 이름을 모르는 고객의 게임 선택 | 인원·난이도·장르·시간별 검색과 맞춤형 추천 |
-| 게임 위치와 규칙에 대한 반복 문의 | 보관 위치와 YouTube 설명 영상 제공 |
-| 매장 이용 정보 확인 | 메뉴·이용 요금·이용 방법·이벤트 안내 통합 |
-| 매장 태블릿 중심의 편리한 접근 | 가로형 태블릿 중심 UI 및 화면 크기·방향에 대응하는 레이아웃 |
+| 매주 달라지는 참가자와 조 편성 | 선수 명부 재사용 및 회차별 대진 자동 생성 |
+| 현장에서 경기 진행 상황 확인 | 모바일 대진표, 경기 검색·필터, 점수 입력 |
+| 회차별 기록과 시즌 통계 관리 | 순위·승률·상대전적 집계 및 시즌 수상자 확정 |
+| 참가자의 편리한 기록 조회 | 별도 회원가입 없이 대진표와 개인 기록 조회 |
 
 **주요 구현**
 
-- 게임 데이터 기반 복합 검색, 최근 등록 게임 및 조건별 추천
-- 게임 상세 정보, 매장 내 보관 위치 및 설명 영상 제공
-- 메뉴 및 매장 이용 정보 통합, 태블릿 중심의 반응형 UI
-- GitHub Actions 기반 Flutter Web 빌드 및 Cloudflare Pages 배포 자동화
+- 조별 풀리그·토너먼트 대진 자동 생성 및 예선 결과에 따른 본선 편성
+- 경기 결과 입력·정정, 몰수 처리, 실시간 진행률과 순위 갱신
+- 선수별 경기 이력, 승률, 상대전적, 출석 현황 및 시즌 수상자 관리
 
 **핵심 기술과 문제 해결**
 
-- **가중치 기반 추천** — 플레이 가능 인원 범위가 겹치는 게임을 선별하고 추천 인원·장르·난이도·시간·매장 추천 여부에 점수를 부여합니다. 난이도와 시간이 인접한 후보에도 부분 점수를 적용합니다.
-- **사용자 경험 개선** — 화면 크기와 방향에 맞게 레이아웃을 조정하고, 운영본 위젯 테스트에 화면 회전 시 검색 필터와 추천 조건 유지 시나리오를 포함했습니다.
-- **운영 및 배포 효율화** — 앱에 포함된 JSON으로 별도 백엔드 요청 없이 검색·추천을 수행합니다. 운영 저장소의 main 브랜치 변경 시 GitHub Actions로 웹 빌드·배포를 자동화합니다.
+- **대진 자동 생성** — Circle Method로 조 내 모든 선수 조합을 한 번씩 배정하며, 홀수 인원의 경우 라운드별 휴식을 고려합니다.
+- **동률 순위 계산** — 상대전적과 동률자 간 미니리그 성적, 세트 득실을 비교하고 끝까지 동일하면 공동순위를 부여합니다.
+- **동시 입력 충돌 방지** — 운영본 PostgreSQL RPC에서 입력 화면을 열었을 당시의 경기 결과와 수정 시각을 비교해, 다른 기기가 먼저 저장한 결과를 오래된 화면에서 덮어쓰지 않도록 처리합니다.
 
-**기술 스택** · Flutter Web, Dart, Material, JSON, youtube_player_iframe, GitHub Actions, Cloudflare Pages
+**기술 스택** · Next.js 15, React 19, TypeScript, Supabase(PostgreSQL, Auth, Realtime), Cloudflare Workers, vinext, Vitest
 
-[실제 운영 웹 앱](https://mongmongplay.pages.dev/) · [공개 저장소](https://github.com/Ms-211/mongmong_app_portfolio) · [추천 로직](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/recommendation.md) · [데이터 구조](https://github.com/Ms-211/mongmong_app_portfolio/blob/main/docs/data.md)
+[공개 저장소](https://github.com/Ms-211/sunday-pingpong-league) · [대진 생성 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/round-robin/generateRoundRobin.ts) · [순위 계산 로직](https://github.com/Ms-211/sunday-pingpong-league/blob/main/src/domain/standings/calculateStandings.ts)
 
-<sub>이미지는 실제 운영 화면입니다. 공개 데모는 이전 버전(게임 409종)이며 운영 데이터 일부, 최신 반응형 테스트 및 자동 배포 설정은 제외되어 있습니다.</sub>
+<sub>동시 입력 충돌 방지는 최신 운영본의 구현 내용이며 현재 공개본에는 해당 후속 마이그레이션이 포함되어 있지 않습니다.</sub>
 
 ---
 
